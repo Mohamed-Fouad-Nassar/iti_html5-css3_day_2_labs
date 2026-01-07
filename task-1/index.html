@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      @import url("../global.css");
+
+      div {
+        margin: 100px auto;
+        > * {
+          display: block;
+          margin: 10px auto;
+        }
+      }
+
+      canvas {
+        border: 3px solid #000;
+        border-radius: 10px;
+        width: 800px;
+        height: 500px;
+      }
+    </style>
+    <title>Task 1 - Canvas</title>
+  </head>
+  <body>
+    <a class="back-btn" href="../index.html"
+      ><i class="fa-solid fa-arrow-left"></i> back</a
+    >
+
+    <div>
+      <input type="color" id="color" />
+      <button id="submit" class="btn-primary">submit</button>
+    </div>
+
+    <canvas></canvas>
+    <script src="./main.js"></script>
+  </body>
+</html>
